@@ -23,7 +23,6 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=MokshFF&style=flat-square&color=00bfff&label=Profile+Views"/>
 
 </div>
 
